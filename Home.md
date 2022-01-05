@@ -1,15 +1,30 @@
 # Engineering Exploration
 ## Project Management
 
-Today we learnt,
+Today we learned,
 
 * Introduction to Project Management
 
-* Team work
-
-![components](https://photos.app.goo.gl/jWST3ZZtfRCnfQgi9)
+* Teamwork
 
 
-![engg exploration](https://images.newscientist.com/wp-content/uploads/2021/04/21160754/21-april_pepper-the-robot.jpg)
 
 
+![](https://github.com/ShettiVinaya/Vinaya-Shetti/blob/main/wiki-images/EnggExp.jpeg)
+
+
+
+
+
+
+
+
+
+
+
+Student Details
+
+|SI No.|Name|SRN No.|
+|------|----|-------|
+|1|Vinaya Shetti|01FE21BEC232|
+|2|Rakshita Salgeri|01FE21BEC222|
