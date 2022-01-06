@@ -1,11 +1,11 @@
 # Engineering Exploration
 ## Project Management
 
-Today we learned,
+Student Information
 
-* Introduction to Project Management
-
-* Teamwork
+Name: Vinaya Shetti
+SRN: 01FE21BEC232
+Roll No. : 1641
 
 
 
