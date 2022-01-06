@@ -22,9 +22,3 @@ Today we learned,
 
 
 
-Student Details
-
-|SI No.|Name|SRN No.|
-|------|----|-------|
-|1|Vinaya Shetti|01FE21BEC232|
-|2|Rakshita Salgeri|01FE21BEC222|
