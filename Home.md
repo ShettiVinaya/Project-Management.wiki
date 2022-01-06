@@ -12,9 +12,9 @@
 
 Student Details
 
-|SI No.|Name|Roll no.|SRN|
-|------|----|--------|---|
-|1|Vinaya|1641|01FE21BEC232|
+|SI No.|Name|Roll no.|SRN|Hobby|
+|------|----|--------|---|-----|
+|1|Vinaya|1641|01FE21BEC232|Reading|
 
 
 
