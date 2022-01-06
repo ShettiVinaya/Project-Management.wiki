@@ -14,6 +14,16 @@ Today we learned,
 
 
 
+Student Details
+
+|SI No.|Name|Place|
+|------|----|-----|
+|1|Rakshita|Hubli|
+|2|Vinaya|Hubli|
+|3|Ashrit|Hubli|
+|4|Pradeep|Hubli|
+
+
 
 
 
