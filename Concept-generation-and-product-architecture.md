@@ -1,4 +1,4 @@
-## 4.3 MORPHOLOGICAL CHART
+## 4.3 Morphological Chart
 
 |SI No.|Functions|Means 1|Means 2|Means 3|Means 4|
 |------|---------|-------|-------|-------|-------|
